@@ -1,0 +1,16 @@
+[package]
+name = "course-image-pipeline"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+axum = "0.7"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "time"] }
+
+[[bin]]
+name = "course-image-service"
+path = "src/bin/course_image_service.rs"

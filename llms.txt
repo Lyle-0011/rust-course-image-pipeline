@@ -1,0 +1,19 @@
+# rust-course-image-pipeline
+
+> Async Rust service for deadline-aware course image uploads and stored WebP variants.
+
+## What this repository proves
+
+User outcome: A runnable upload-to-resize service with deadline classification and educator-ready results.
+Use case: course-image-delivery
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `BASE_URL: &str = "https://api.infrai.cc"`
+
+Infrai capabilities used: storage.bucket.create, storage.object.presign, image.resize
+Runnable entry points: see README.md
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
